@@ -9,9 +9,9 @@ import (
 	"strings"
 	"time"
 
-	"github.com/janearc/keel/ledger"
-	"github.com/janearc/keel/transcript"
-	"github.com/janearc/keel/windows"
+	"github.com/the-vorrh/keel/ledger"
+	"github.com/the-vorrh/keel/transcript"
+	"github.com/the-vorrh/keel/windows"
 )
 
 // seams prints every discontinuity in the transcript and the keel record, with

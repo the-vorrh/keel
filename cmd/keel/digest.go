@@ -6,9 +6,9 @@ import (
 	"path/filepath"
 	"time"
 
-	"github.com/janearc/keel/digest"
-	"github.com/janearc/keel/internal/disk"
-	"github.com/janearc/keel/transcript"
+	"github.com/the-vorrh/keel/digest"
+	"github.com/the-vorrh/keel/internal/disk"
+	"github.com/the-vorrh/keel/transcript"
 )
 
 // keel digest turns a transcript into something two people can read. Output

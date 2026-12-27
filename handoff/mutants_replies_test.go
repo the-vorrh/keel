@@ -4,7 +4,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/janearc/keel/windows"
+	"github.com/the-vorrh/keel/windows"
 )
 
 // A short reply right after the window's first turn still gets that assistant

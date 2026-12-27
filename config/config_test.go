@@ -7,7 +7,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/janearc/keel/windows"
+	"github.com/the-vorrh/keel/windows"
 )
 
 func write(t *testing.T, body string) string {

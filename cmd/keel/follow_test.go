@@ -6,7 +6,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/janearc/keel/transcript"
+	"github.com/the-vorrh/keel/transcript"
 )
 
 // followLines writes a transcript and scans it.

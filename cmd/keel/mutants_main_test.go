@@ -8,7 +8,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/janearc/keel/themes"
+	"github.com/the-vorrh/keel/themes"
 )
 
 // The tests below cover what a first mutation run found untested: command

@@ -10,11 +10,11 @@ import (
 	"strings"
 	"time"
 
-	"github.com/janearc/keel/internal/disk"
-	"github.com/janearc/keel/ollama"
-	"github.com/janearc/keel/themes"
-	"github.com/janearc/keel/transcript"
-	"github.com/janearc/keel/windows"
+	"github.com/the-vorrh/keel/internal/disk"
+	"github.com/the-vorrh/keel/ollama"
+	"github.com/the-vorrh/keel/themes"
+	"github.com/the-vorrh/keel/transcript"
+	"github.com/the-vorrh/keel/windows"
 )
 
 // ask answers a question from the record without asking the owner. It first

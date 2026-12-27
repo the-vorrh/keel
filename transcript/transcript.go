@@ -7,7 +7,7 @@
 // calls, tool results, compaction boundaries, refusals, and the tree of
 // parent links that shows which records are still current after a rewind.
 //
-// vulture (github.com/janearc/vulture) does the parsing, reading each line
+// vulture (github.com/the-vorrh/vulture) does the parsing, reading each line
 // once, as the harness wrote it. This package decides what the records mean:
 // who said a turn, which records are the owner's, and how a call is
 // summarized.
@@ -25,9 +25,9 @@ import (
 	"strings"
 	"time"
 
-	"github.com/janearc/vulture"
-	vulturev1 "github.com/janearc/vulture/api/vulture/v1"
-	"github.com/janearc/vulture/tree"
+	"github.com/the-vorrh/vulture"
+	vulturev1 "github.com/the-vorrh/vulture/api/vulture/v1"
+	"github.com/the-vorrh/vulture/tree"
 )
 
 // Who identifies the speaker of a turn.

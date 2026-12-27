@@ -27,8 +27,8 @@ import (
 	"strings"
 	"time"
 
-	"github.com/janearc/keel/fence"
-	"github.com/janearc/keel/homes"
+	"github.com/the-vorrh/keel/fence"
+	"github.com/the-vorrh/keel/homes"
 )
 
 var (

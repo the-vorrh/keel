@@ -8,9 +8,9 @@ import (
 	"strings"
 	"time"
 
-	"github.com/janearc/keel/internal/disk"
-	"github.com/janearc/puzzlemouth/pzm"
-	"github.com/janearc/puzzlemouth/verb"
+	"github.com/the-vorrh/keel/internal/disk"
+	"github.com/the-vorrh/puzzlemouth/pzm"
+	"github.com/the-vorrh/puzzlemouth/verb"
 )
 
 // keel is built on puzzlemouth (pzm). Each command is declared here once, with

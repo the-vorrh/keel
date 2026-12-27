@@ -4,7 +4,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/janearc/keel/windows"
+	"github.com/the-vorrh/keel/windows"
 )
 
 func TestReplies(t *testing.T) {

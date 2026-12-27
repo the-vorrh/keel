@@ -6,7 +6,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/janearc/keel/internal/disk"
+	"github.com/the-vorrh/keel/internal/disk"
 )
 
 // A real run writes. A dry run reports each write and makes none.

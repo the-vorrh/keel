@@ -8,7 +8,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/janearc/keel/transcript"
+	"github.com/the-vorrh/keel/transcript"
 )
 
 // The staleness rule: the by-hand handoff and the live themes must be newer

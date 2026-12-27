@@ -8,7 +8,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/janearc/keel/transcript"
+	"github.com/the-vorrh/keel/transcript"
 )
 
 // touched answers "did anything write to my file?" from the record, never from

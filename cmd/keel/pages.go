@@ -1,6 +1,6 @@
 package main
 
-import "github.com/janearc/puzzlemouth/verb"
+import "github.com/the-vorrh/puzzlemouth/verb"
 
 // pages holds the text of `keel help COMMAND`, keyed by command name.
 var pages = map[string]verb.Page{

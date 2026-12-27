@@ -7,7 +7,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/janearc/keel/transcript"
+	"github.com/the-vorrh/keel/transcript"
 )
 
 // session is synthetic: two compactions, each followed by a summary, with

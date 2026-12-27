@@ -4,7 +4,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/janearc/keel/windows"
+	"github.com/the-vorrh/keel/windows"
 )
 
 // A long owner turn that is also praise is kept whole under TYPED AT LENGTH,

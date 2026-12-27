@@ -8,8 +8,8 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/janearc/keel/homes"
-	"github.com/janearc/keel/themes"
+	"github.com/the-vorrh/keel/homes"
+	"github.com/the-vorrh/keel/themes"
 )
 
 // integrityRun runs keel integrity and returns its report and error.

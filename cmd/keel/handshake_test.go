@@ -9,7 +9,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/janearc/keel/transcript"
+	"github.com/the-vorrh/keel/transcript"
 )
 
 const hsFixture = `{"type":"user","timestamp":"2026-10-08T07:03:00.000Z","message":{"role":"user","content":"hello"}}

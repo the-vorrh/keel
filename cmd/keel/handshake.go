@@ -10,8 +10,8 @@ import (
 	"strings"
 	"time"
 
-	"github.com/janearc/keel/internal/disk"
-	"github.com/janearc/keel/transcript"
+	"github.com/the-vorrh/keel/internal/disk"
+	"github.com/the-vorrh/keel/transcript"
 )
 
 // handshake reports, in numbers, what state the agent's record is in, so that

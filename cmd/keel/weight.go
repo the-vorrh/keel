@@ -8,7 +8,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/janearc/keel/transcript"
+	"github.com/the-vorrh/keel/transcript"
 )
 
 // weight shows what filled a window: its largest tool results, the tool that

@@ -14,7 +14,7 @@ package themes
 
 import (
 	"fmt"
-	"github.com/janearc/keel/internal/disk"
+	"github.com/the-vorrh/keel/internal/disk"
 	"os"
 	"path/filepath"
 	"regexp"

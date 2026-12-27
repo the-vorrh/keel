@@ -8,7 +8,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/janearc/keel/transcript"
+	"github.com/the-vorrh/keel/transcript"
 )
 
 // noUmask clears the process umask for the test, so that files get exactly the

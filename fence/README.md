@@ -183,7 +183,7 @@ be asked every time, change that in 1Password's ssh agent settings.
 
 ## Read grants
 
-[vulture](https://github.com/janearc/vulture) reads session transcripts. An
+[vulture](https://github.com/the-vorrh/vulture) reads session transcripts. An
 agent may read its own, and needs your approval to read another agent's. fence
 handles that approval too:
 

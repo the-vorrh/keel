@@ -18,9 +18,9 @@ import (
 	"strings"
 	"time"
 
-	"github.com/janearc/keel/internal/disk"
-	"github.com/janearc/vulture"
-	vulturev1 "github.com/janearc/vulture/api/vulture/v1"
+	"github.com/the-vorrh/keel/internal/disk"
+	"github.com/the-vorrh/vulture"
+	vulturev1 "github.com/the-vorrh/vulture/api/vulture/v1"
 )
 
 // turn is one thing somebody said, as the transcript records it.

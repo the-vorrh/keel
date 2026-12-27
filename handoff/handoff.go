@@ -13,8 +13,8 @@ import (
 	"sort"
 	"strings"
 
-	"github.com/janearc/keel/selectors"
-	"github.com/janearc/keel/windows"
+	"github.com/the-vorrh/keel/selectors"
+	"github.com/the-vorrh/keel/windows"
 )
 
 // sectionNames lists the sections every handoff has, in order.

@@ -8,7 +8,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/janearc/keel/fence"
+	"github.com/the-vorrh/keel/fence"
 )
 
 // vultureUsage is printed when a vulture command is used incorrectly.

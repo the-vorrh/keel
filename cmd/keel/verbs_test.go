@@ -9,7 +9,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/janearc/keel/transcript"
+	"github.com/the-vorrh/keel/transcript"
 )
 
 // sessionFixture is a synthetic session with made-up words, one compaction and

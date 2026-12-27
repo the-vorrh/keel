@@ -11,13 +11,13 @@ import (
 	"strings"
 	"time"
 
-	"github.com/janearc/keel/config"
-	"github.com/janearc/keel/handoff"
-	"github.com/janearc/keel/internal/disk"
-	"github.com/janearc/keel/selectors"
-	"github.com/janearc/keel/themes"
-	"github.com/janearc/keel/transcript"
-	"github.com/janearc/keel/windows"
+	"github.com/the-vorrh/keel/config"
+	"github.com/the-vorrh/keel/handoff"
+	"github.com/the-vorrh/keel/internal/disk"
+	"github.com/the-vorrh/keel/selectors"
+	"github.com/the-vorrh/keel/themes"
+	"github.com/the-vorrh/keel/transcript"
+	"github.com/the-vorrh/keel/windows"
 )
 
 // logf writes one JSON log line in the same format as the earlier Python tool

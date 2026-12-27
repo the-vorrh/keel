@@ -9,8 +9,8 @@ import (
 	"strings"
 	"time"
 
-	"github.com/janearc/keel/homes"
-	"github.com/janearc/keel/internal/disk"
+	"github.com/the-vorrh/keel/homes"
+	"github.com/the-vorrh/keel/internal/disk"
 )
 
 // This file logs every tool call to disk and commits every write made in a

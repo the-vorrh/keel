@@ -8,7 +8,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/janearc/keel/homes"
+	"github.com/the-vorrh/keel/homes"
 )
 
 // homesVorrh is a temporary vorrh with git limited to the temp directories.

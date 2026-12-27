@@ -9,7 +9,7 @@ import (
 	"path/filepath"
 	"strings"
 
-	"github.com/janearc/keel/homes"
+	"github.com/the-vorrh/keel/homes"
 )
 
 // keel lore installs an agent's lore (its "lorrh"), which is standing text that

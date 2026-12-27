@@ -3,7 +3,7 @@ package main
 import (
 	"context"
 	"fmt"
-	"github.com/janearc/keel/windows"
+	"github.com/the-vorrh/keel/windows"
 	"io"
 	"os"
 	"os/exec"
@@ -11,8 +11,8 @@ import (
 	"strings"
 	"time"
 
-	"github.com/janearc/keel/ledger"
-	"github.com/janearc/keel/themes"
+	"github.com/the-vorrh/keel/ledger"
+	"github.com/the-vorrh/keel/themes"
 )
 
 // receipt reports what a span of time left on disk, formatted as the "## what"

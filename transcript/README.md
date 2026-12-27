@@ -1,7 +1,7 @@
 # transcript
 
 Reads a session transcript and returns its turns, compactions and tool calls.
-The parsing is done by [vulture](https://github.com/janearc/vulture).
+The parsing is done by [vulture](https://github.com/the-vorrh/vulture).
 
     Find(sid)          finds the transcript for a session id
     Newest(cwd)        finds the newest session for a directory

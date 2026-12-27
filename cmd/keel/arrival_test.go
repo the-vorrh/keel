@@ -7,7 +7,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/janearc/keel/homes"
+	"github.com/the-vorrh/keel/homes"
 )
 
 // TestWakeHookOnArrival checks that the SessionStart hook's wake prints on

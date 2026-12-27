@@ -12,7 +12,7 @@ import (
 
 	"gopkg.in/yaml.v3"
 
-	"github.com/janearc/keel/windows"
+	"github.com/the-vorrh/keel/windows"
 )
 
 // yamlFile is the layout of config.yml.

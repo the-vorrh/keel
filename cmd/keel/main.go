@@ -15,9 +15,9 @@ import (
 	"strings"
 	"time"
 
-	"github.com/janearc/keel/themes"
-	"github.com/janearc/keel/transcript"
-	"github.com/janearc/keel/windows"
+	"github.com/the-vorrh/keel/themes"
+	"github.com/the-vorrh/keel/transcript"
+	"github.com/the-vorrh/keel/windows"
 )
 
 // paths holds where keel reads and writes. Nothing about a particular session

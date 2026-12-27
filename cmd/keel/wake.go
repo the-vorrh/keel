@@ -9,11 +9,11 @@ import (
 	"regexp"
 	"strings"
 
-	"github.com/janearc/keel/homes"
-	"github.com/janearc/keel/internal/disk"
-	"github.com/janearc/keel/ledger"
-	"github.com/janearc/keel/selectors"
-	"github.com/janearc/keel/themes"
+	"github.com/the-vorrh/keel/homes"
+	"github.com/the-vorrh/keel/internal/disk"
+	"github.com/the-vorrh/keel/ledger"
+	"github.com/the-vorrh/keel/selectors"
+	"github.com/the-vorrh/keel/themes"
 )
 
 // hookCap is the most hook output the harness delivers whole. Anything longer

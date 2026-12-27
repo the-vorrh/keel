@@ -8,7 +8,7 @@ import (
 	"testing"
 	"unicode"
 
-	"github.com/janearc/keel/transcript"
+	"github.com/the-vorrh/keel/transcript"
 )
 
 // TestHelpClaudeFitsHookOutput checks the size of help-claude. The harness

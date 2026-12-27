@@ -11,8 +11,8 @@ import (
 	"strings"
 	"time"
 
-	"github.com/janearc/keel/homes"
-	"github.com/janearc/keel/windows"
+	"github.com/the-vorrh/keel/homes"
+	"github.com/the-vorrh/keel/windows"
 )
 
 // This file holds the commands the owner runs to manage agent homes, such as

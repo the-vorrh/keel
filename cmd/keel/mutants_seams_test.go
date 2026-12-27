@@ -3,15 +3,15 @@ package main
 import (
 	"bytes"
 	"fmt"
-	"github.com/janearc/keel/windows"
+	"github.com/the-vorrh/keel/windows"
 	"os"
 	"path/filepath"
 	"strings"
 	"testing"
 	"time"
 
-	"github.com/janearc/keel/ledger"
-	"github.com/janearc/keel/transcript"
+	"github.com/the-vorrh/keel/ledger"
+	"github.com/the-vorrh/keel/transcript"
 )
 
 // seamsRecord is a record whose transcript has the given lines.

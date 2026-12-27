@@ -8,8 +8,8 @@ import (
 	"path/filepath"
 	"strings"
 
-	"github.com/janearc/keel/homes"
-	"github.com/janearc/keel/transcript"
+	"github.com/the-vorrh/keel/homes"
+	"github.com/the-vorrh/keel/transcript"
 )
 
 // An imported agent brings its memory. ../../homes/memory.go does the work, and

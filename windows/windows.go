@@ -14,7 +14,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/janearc/keel/selectors"
+	"github.com/the-vorrh/keel/selectors"
 )
 
 // Turn is one turn parsed from a window file.

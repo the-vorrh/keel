@@ -1,7 +1,6 @@
 package handoff
 
 import (
-	"bufio"
 	"encoding/json"
 	"fmt"
 	"os"
@@ -13,9 +12,9 @@ import (
 	"strings"
 	"time"
 
-	"github.com/janearc/keel/internal/disk"
-	"github.com/janearc/keel/selectors"
-	"github.com/janearc/keel/windows"
+	"github.com/the-vorrh/keel/internal/disk"
+	"github.com/the-vorrh/keel/selectors"
+	"github.com/the-vorrh/keel/windows"
 )
 
 // Budget is the size of the current page in characters, about 85k tokens. The
@@ -31,14 +30,12 @@ type pinSet map[int]bool
 // ReadPins reads the pinned list. A missing file means no pins.
 func ReadPins(path string) pinSet {
 	pins := pinSet{}
-	file, err := os.Open(path)
+	raw, err := os.ReadFile(path)
 	if err != nil {
 		return pins
 	}
-	defer file.Close()
-	sc := bufio.NewScanner(file)
-	for sc.Scan() {
-		ln := strings.TrimSpace(strings.SplitN(sc.Text(), "#", 2)[0])
+	for line := range strings.Lines(string(raw)) {
+		ln := strings.TrimSpace(strings.SplitN(line, "#", 2)[0])
 		if number, err := strconv.Atoi(ln); err == nil && ln != "" &&
 			isDigits(ln) {
 			pins[number] = true
@@ -72,14 +69,12 @@ func ReadWeights(path string) Weights {
 		"praise":        0.15,
 		"always_newest": 2,
 	}
-	file, err := os.Open(path)
+	raw, err := os.ReadFile(path)
 	if err != nil {
 		return weights
 	}
-	defer file.Close()
-	sc := bufio.NewScanner(file)
-	for sc.Scan() {
-		fields := strings.Fields(strings.SplitN(sc.Text(), "#", 2)[0])
+	for line := range strings.Lines(string(raw)) {
+		fields := strings.Fields(strings.SplitN(line, "#", 2)[0])
 		if len(fields) != 2 {
 			continue
 		}

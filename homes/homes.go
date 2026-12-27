@@ -13,7 +13,7 @@ import (
 	"encoding/json"
 	"errors"
 	"fmt"
-	"github.com/janearc/keel/internal/disk"
+	"github.com/the-vorrh/keel/internal/disk"
 	"io/fs"
 	"os"
 	"os/exec"

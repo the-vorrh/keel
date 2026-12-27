@@ -9,7 +9,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/janearc/keel/selectors"
+	"github.com/the-vorrh/keel/selectors"
 )
 
 // wakeCap is the most hook output the harness delivers whole. It is written out

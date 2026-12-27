@@ -10,9 +10,9 @@ import (
 	"strings"
 	"syscall"
 
-	"github.com/janearc/keel/homes"
-	"github.com/janearc/keel/selectors"
-	"github.com/janearc/keel/windows"
+	"github.com/the-vorrh/keel/homes"
+	"github.com/the-vorrh/keel/selectors"
+	"github.com/the-vorrh/keel/windows"
 )
 
 // finding is one line of an integrity report: a level and what was found. The

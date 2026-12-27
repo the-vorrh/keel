@@ -217,7 +217,7 @@ If there is no session id, keel uses the newest transcript for the current
 directory.
 
 The command line is built on
-[puzzlemouth](https://github.com/janearc/puzzlemouth). Commands that write
+[puzzlemouth](https://github.com/the-vorrh/puzzlemouth). Commands that write
 accept `--dry-run`, which reports what would change without changing it. Put
 arguments that begin with `-` after `--`.
 
@@ -256,5 +256,5 @@ tool we use for linting and releases.
 Apache 2.0. See [LICENSE.txt](LICENSE.txt).
 
 <!-- firehouse: bottom -->
-![small. practical. miracles.](doc/assets/closing.png)
+![thinking. working. dreaming.](doc/assets/closing.png)
 <!-- /firehouse: bottom -->

@@ -9,7 +9,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/janearc/keel/themes"
+	"github.com/the-vorrh/keel/themes"
 )
 
 // The tests below cover what mutation testing found untested in verbs.go.

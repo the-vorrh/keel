@@ -10,9 +10,9 @@ import (
 	"strings"
 	"time"
 
-	"github.com/janearc/keel/internal/disk"
-	"github.com/janearc/keel/selectors"
-	"github.com/janearc/keel/transcript"
+	"github.com/the-vorrh/keel/internal/disk"
+	"github.com/the-vorrh/keel/selectors"
+	"github.com/the-vorrh/keel/transcript"
 )
 
 // Period is a closed span of time that is never written out. A window that

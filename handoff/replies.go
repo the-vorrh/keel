@@ -3,8 +3,8 @@ package handoff
 import (
 	"fmt"
 
-	"github.com/janearc/keel/selectors"
-	"github.com/janearc/keel/windows"
+	"github.com/the-vorrh/keel/selectors"
+	"github.com/the-vorrh/keel/windows"
 )
 
 // antecedent is how much of the preceding turn is kept with a short reply.

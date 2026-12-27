@@ -12,7 +12,7 @@ import (
 	"time"
 	"unicode/utf8"
 
-	"github.com/janearc/keel/homes"
+	"github.com/the-vorrh/keel/homes"
 )
 
 // callsNow is a fixed time, used to name the log files.

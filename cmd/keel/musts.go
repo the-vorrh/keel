@@ -11,9 +11,9 @@ import (
 	"strings"
 	"time"
 
-	"github.com/janearc/keel/internal/disk"
-	"github.com/janearc/keel/selectors"
-	"github.com/janearc/puzzlemouth/config"
+	"github.com/the-vorrh/keel/internal/disk"
+	"github.com/the-vorrh/keel/selectors"
+	"github.com/the-vorrh/puzzlemouth/config"
 )
 
 // keel's config belongs to the owner. It lists the things every wake must

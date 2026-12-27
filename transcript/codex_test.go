@@ -10,8 +10,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/janearc/keel/transcript/iomock"
 	"github.com/klauspost/compress/zstd"
+	"github.com/the-vorrh/keel/transcript/iomock"
 	"go.uber.org/mock/gomock"
 )
 

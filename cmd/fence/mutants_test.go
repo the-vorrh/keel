@@ -1,7 +1,7 @@
 package main
 
 import (
-	"github.com/janearc/keel/fence"
+	"github.com/the-vorrh/keel/fence"
 	"net"
 	"os"
 	"path/filepath"

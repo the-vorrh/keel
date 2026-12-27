@@ -6,7 +6,7 @@ import (
 	"path/filepath"
 	"testing"
 
-	"github.com/janearc/keel/internal/testhome"
+	"github.com/the-vorrh/keel/internal/testhome"
 )
 
 // TestMain gives the whole test binary its own HOME before any test runs.
