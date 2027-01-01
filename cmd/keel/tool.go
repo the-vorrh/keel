@@ -407,9 +407,12 @@ func (d declaring) carving() {
 	}
 	d.verb("add-session", "create a home and a record for an agent", carves,
 		func(call pzm.Call) error {
-			return carveHome(call.Out(),
-				named(call, "neighborhood", "lore"),
-				d.do.clock())
+			carve := named(call, "neighborhood", "lore")
+			if carve.name == "help" {
+				_, err := fmt.Fprint(call.Out(), pages["add-session"])
+				return err
+			}
+			return carveHome(call.Out(), carve, d.do.clock())
 		}, neighborhood, lore)
 	d.verb("update-agent-homes", "reapply the template to agent homes",
 		updatesHomes, func(call pzm.Call) error {

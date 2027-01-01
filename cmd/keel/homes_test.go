@@ -26,6 +26,45 @@ func tempVorrh(t *testing.T) string {
 	return root
 }
 
+func TestAddSessionHelp(t *testing.T) {
+	for _, arg := range []string{"help", "--help"} {
+		t.Run(arg, func(t *testing.T) {
+			root := tempVorrh(t)
+			var out bytes.Buffer
+			if err := addSession(&out, []string{arg}, time.Time{}); err != nil {
+				t.Fatal(err)
+			}
+			if !strings.Contains(out.String(), "keel add-session NAME") {
+				t.Errorf("expected usage, got %q", out.String())
+			}
+			entries, err := os.ReadDir(root)
+			if err != nil {
+				t.Fatal(err)
+			}
+			if len(entries) != 1 || entries[0].Name() != "config" {
+				t.Errorf("help changed the vorrh: %v", entries)
+			}
+		})
+	}
+}
+
+func TestAddSessionRefusesMissingOrInvalidName(t *testing.T) {
+	root := tempVorrh(t)
+	for _, args := range [][]string{nil, {"bad/name"}} {
+		var out bytes.Buffer
+		if err := addSession(&out, args, time.Time{}); err == nil {
+			t.Errorf("add-session %q succeeded", args)
+		}
+	}
+	entries, err := os.ReadDir(root)
+	if err != nil {
+		t.Fatal(err)
+	}
+	if len(entries) != 1 || entries[0].Name() != "config" {
+		t.Errorf("invalid name changed the vorrh: %v", entries)
+	}
+}
+
 // signerConfig writes a global git config with a user name, which adding an
 // agent needs, and nothing else: no email address and no key.
 func signerConfig(t *testing.T) string {
